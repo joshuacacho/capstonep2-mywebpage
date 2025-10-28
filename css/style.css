@@ -1,0 +1,29 @@
+.heros{
+    background-color: #FFF58A;
+}
+
+h1{
+    color: purple;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.my-skills{
+    background-color: #FFF58A;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*make photo image rounded*/
+.resume-photo{
+    border-radius: 50%;
+}
+
+.footer{
+    background-color: #FFF58A ;
+}
+
+.footer-links{
+    color: purple;
+}
